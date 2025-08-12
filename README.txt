@@ -9,9 +9,9 @@ Descrição: Este script automatiza a padronização, conversão de dados e sinc
 export-cadastro/
 ├── main.py                         ← script principal
 ├── functions.py                    ← script com funções auxiliares
-├── local-planilha-template/
+├── local-planilha-template/        ← Pasta para o template que vai usar
 │   └── TEMPLATE-CADASTROS.xlsx     ← planilha modelo (com abas 'EXPORT' e 'GERAL')
-├── local-planilha-export/
+├── local-planilha-export/          ← Pasta exportada do sistema pra ser adicionada
 │   └── Motorista.xlsx              ← planilha com dados dos motoristas
 ├── README.txt
 ├── venv/                           ← ambiente virtual (opcional)
