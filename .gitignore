@@ -1,0 +1,6 @@
+*.xlsx
+*.xlsm
+__pycache__/
+*.pyc
+*.bak
+venv/
